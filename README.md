@@ -4,10 +4,10 @@ Report problems with TBA here. This repository contains issue tracking and repor
 
 ## Reporting
 
-Until in-app reporting is available, a GitHub account is required to open an issue here. Describe the problem, steps to reproduce it, the TBA version, game region, and device model.
+Until in-app reporting is available, a GitHub account is required to open an issue here. Describe the problem, steps to reproduce it, the TBA version, game region, and device model if relevant.
 
-Issues and comments in this repository are public. Do not post passwords, account details, personal information, ROMs, BIOS files, save states, or game screenshots as public attachments. Save states may contain game data and personal progress.
+The planned in-app form is text only: review your description, then explicitly send it to a public GitHub issue without needing a GitHub account. It does not upload save states, screenshots, ZIPs, or other files. This service is not live yet.
 
-The planned in-app report form will send your approved description and limited game, app, and device information to a public issue without requiring a GitHub account. Optional states and pictures will be stored privately for the developer, rather than uploaded as public GitHub attachments. The form will explain what it sends before submission. This service is not live yet.
+Issues and comments in this repository are public. Do not include passwords, account details, personal information, ROMs, BIOS files, save states, or game screenshots. Save states may contain game data and personal progress.
 
-Do not upload copyrighted ROM or BIOS files. A bug report does not guarantee that a problem can be reproduced or fixed.
+A bug report does not guarantee that a problem can be reproduced or fixed.
