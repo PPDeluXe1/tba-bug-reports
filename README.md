@@ -1,13 +1,53 @@
 # TBA bug reports
 
-Report problems with TBA here. This repository contains issue tracking and reporting guidance only; it does not contain TBA, Expanded View, or emulation-core source.
+Public bug-report guidance and issue tracking for TBA.
 
-## Reporting
+## Report from TBA
 
-Until in-app reporting is available, a GitHub account is required to open an issue here. Describe the problem, steps to reproduce it, the TBA version, game region, and device model if relevant.
+The **v0.1.14.0 test build** adds text-only reporting in the in-game menu:
 
-The planned in-app form is text only: review your description, then explicitly send it to a public GitHub issue without needing a GitHub account. It does not upload save states, screenshots, ZIPs, or other files. This service is not live yet.
+1. Choose **Report a bug**, directly below **Load State**.
+2. Describe what happened and what you expected.
+3. Choose **Review report** and read the exact description that will be published.
+4. Choose **Send** when you are ready to make that text public.
 
-Issues and comments in this repository are public. Do not include passwords, account details, personal information, ROMs, BIOS files, save states, or game screenshots. Save states may contain game data and personal progress.
+**No GitHub account is required for the in-app flow.** A dedicated reporting bot
+creates the issue. The report includes your exact description, a random report ID
+and a checksum of the text used to recognize duplicate submissions.
 
-A bug report does not guarantee that a problem can be reproduced or fixed.
+Reports contain **no attachments or automatically collected game, device or build
+metadata**. The app does not attach save states, save files, pictures, ROMs or BIOS
+files. If a game name, app version or reproduction steps would help, type those
+details into your description yourself.
+
+Your description is public. Review it for names, contact details, account data,
+credentials and other private information before sending. Do not include passwords,
+access tokens or proprietary game/BIOS data.
+
+## What makes a useful report
+
+Please describe:
+
+- What you were doing immediately before the problem.
+- What happened and what you expected instead.
+- Steps that reproduce it, if known.
+- The game, TBA version and device, when relevant and safe to share.
+
+Keep the report to text. A short, specific example is more useful than sensitive
+files or account information.
+
+## Beta status
+
+The text-only relay is connected. Fixed synthetic tests have verified the client
+and a Konkr in-app submission, including exact-text review, pending report
+persistence, controller activation and receipt history. These bounded checks do
+not establish general TBA release readiness or service availability under load.
+
+You may also open an issue directly through this repository's **Issues** tab.
+Submitting that way requires a GitHub account; the in-app flow does not.
+
+## Repository scope
+
+This repository contains bug-report guidance and public issue discussions. TBA
+application code, emulator-core code, Expanded View code and application releases
+are outside this repository's scope.
